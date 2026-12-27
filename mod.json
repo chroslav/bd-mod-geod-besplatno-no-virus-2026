@@ -1,0 +1,17 @@
+{
+    "geode": "6.1.0",
+    "gd": { "android": "2.2091", "win": "2.2091" },
+    "id": "burmalda.burmaldesh",
+    "name": "Burmaldesh",
+    "version": "v1.0.0",
+    "developer": "burmalda",
+    "description": "Подключает Geometry Dash к GDPS Бурмалдеш",
+    "settings": {
+        "server-url": {
+            "name": "Адрес сервера",
+            "description": "Без слеша в конце. Если не подключается, добавь /database",
+            "type": "string",
+            "default": "https://glowhosting.ru/gd/apltut"
+        }
+    }
+}
