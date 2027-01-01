@@ -31,7 +31,7 @@ class BDPopup : public geode::Popup {
         FLAlertLayer::create("Burmaldesh", "Server changed. Press Restart game.", "OK")->show();
     }
     void onSettings(CCObject*) { openSettingsPopup(Mod::get()); }
-    void onRestart(CCObject*) { utils::game::restart(); }
+    void onRestart(CCObject*) { utils::game::restart(true); }
 
 public:
     static BDPopup* create() {
